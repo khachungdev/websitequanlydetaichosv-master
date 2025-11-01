@@ -1,0 +1,148 @@
+.card {
+  background: var(--bg-primary);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  transition: all var(--transition-normal);
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-xl);
+  border-color: var(--primary-color);
+}
+
+.card-header {
+  padding: 24px 24px 20px 24px;
+  border-bottom: 1px solid var(--border-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
+}
+
+.card-header h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-color);
+  margin: 0;
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.card-action {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.card-body {
+  padding: 24px;
+}
+
+/* Stat Card Styles */
+.card.stat-card {
+  text-align: center;
+  padding: 32px 24px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-light);
+  position: relative;
+  overflow: hidden;
+}
+
+.card.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--primary-gradient);
+}
+
+.card.stat-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: var(--shadow-xl);
+}
+
+.card.stat-card .icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+  opacity: 0.9;
+  transition: all var(--transition-normal);
+}
+
+.card.stat-card:hover .icon {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+.card.stat-card .value {
+  font-size: 40px;
+  font-weight: 800;
+  color: var(--text-color);
+  margin: 12px 0 8px 0;
+  line-height: 1;
+  transition: all var(--transition-normal);
+}
+
+.card.stat-card:hover .value {
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.card.stat-card .label {
+  color: var(--text-light);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* Action Card Styles */
+.card.action-card {
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  border: 2px solid var(--border-light);
+}
+
+.card.action-card:hover {
+  transform: translateY(-4px) translateX(4px);
+  border-color: var(--primary-color);
+  background: var(--bg-secondary);
+}
+
+.card.action-card:hover h4 {
+  color: var(--primary-color);
+}
+
+/* Modern Glass Effect */
+.card.glass {
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Color Variants */
+.card.card-primary {
+  border-left: 4px solid var(--primary-color);
+}
+
+.card.card-success {
+  border-left: 4px solid var(--success-color);
+}
+
+.card.card-warning {
+  border-left: 4px solid var(--warning-color);
+}
+
+.card.card-danger {
+  border-left: 4px solid var(--danger-color);
+}
+
